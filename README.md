@@ -65,7 +65,7 @@ More upgrades from the Java Edition mod are planned. Item definitions and icons 
 
 ## Known Issues
 
-- Item icons are rendered with the game's item renderer; icon scaling and layering may still look off at some resolutions.
+- Can't keep item after you upgrade you backpack
 - Crashes are still possible in early versions — please report them.
 
 ## Reporting Bugs
