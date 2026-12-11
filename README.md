@@ -1,0 +1,86 @@
+![LS](https://cdn.modrinth.com/data/5vV6tCDu/images/0ab34a46d9814be15d35213f5963814f865ed50d.png)
+
+# Sophisticated Backpacks
+
+**English** | [中文](README_zh.md)
+
+![Version](https://img.shields.io/badge/version-0.1.0-orange)
+![Platform](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
+![Loader](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
+![Side](https://img.shields.io/badge/side-client-lightgrey)
+
+Sophisticated Backpacks introduces upgradable and highly customizable backpacks designed for convenient portable storage. Backpacks come in multiple tiers, each offering increased capacity and support for more upgrades that enhance functionality. They can be worn by the player or placed in the world like a block, making them both functional and flexible.
+
+This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, implemented as a **client-side** mod on top of [LeviLamina](https://github.com/LiteLDev/LeviLamina).
+
+---
+
+## ⚠️ Project Status
+
+> This project is in a very early stage and still has many unresolved bugs. If the mod crashes your game, I sincerely apologize in advance — please give me some time to improve it. Bug reports are highly appreciated.
+
+---
+
+## Screenshots
+
+| Backpack | Browsing items |
+| --- | --- |
+| ![screenshot 1](screenshot/img1.png) | ![screenshot 2](screenshot/img2.png) |
+
+---
+
+## Features
+
+- **6 tiers** of backpacks, each with a larger storage and more upgrade slots.
+
+- **Portable storage** — contents are stored per backpack and persist across drops, world reloads and sessions.
+
+- **Wearable** — equip a backpack in the chest armor slot; a 3D backpack model is rendered on the player's back.
+
+- **Placeable** — sneak-use a backpack to place it in the world as a block, and right-click the block to open it.
+
+- **Upgrade slots** — each backpack has its own upgrade column, so different backpacks can be built for different jobs.
+
+  
+
+## Backpack Tiers
+
+| Tier | Storage slots | Upgrade slots |
+| --- | ---: | ---: |
+| Backpack (leather) | 27 | 1 |
+| Copper Backpack | 45 | 1 |
+| Iron Backpack | 54 | 2 |
+| Gold Backpack | 81 | 3 |
+| Diamond Backpack | 108 | 5 |
+| Netherite Backpack | 120 | 7 |
+
+## Upgrades
+
+| Upgrade | Effect | Status |
+| --- | --- | --- |
+| **Tree Feller Upgrade** | Breaking a log also fells the connected logs (up to 64 blocks) | ✅ Working |
+| **Health Regen Upgrade** | Slowly regenerates health (+1 HP every 4 seconds) | ✅ Working |
+
+More upgrades from the Java Edition mod are planned. Item definitions and icons for further upgrades already exist in the pack, but their gameplay effects are not implemented yet.
+
+## Known Issues
+
+- Item icons are rendered with the game's item renderer; icon scaling and layering may still look off at some resolutions.
+- Crashes are still possible in early versions — please report them.
+
+## Reporting Bugs
+
+When reporting a bug, please include:
+
+1. Your Minecraft Bedrock version and LeviLamina version.
+2. The mod version (see the release tag).
+3. What you did right before the issue.
+4. The crash log / latest log (`logs/crash/trace_*.log`, `logs/latest.log`) if the game crashed.
+
+Issues: <https://github.com/Long-Zixuan/SophisticatedBackpacks-LeviLamina-Release/issues>
+
+## Credits
+
+- Original Java Edition mod **Sophisticated Backpacks** by **P3pp3rF1y** — item names, textures, models and game design originate from that project. Please respect the original project's license.
+- [LeviLamina](https://github.com/LiteLDev/LeviLamina) — Bedrock mod loader.
+- Ported and maintained by LoongLy
