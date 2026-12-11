@@ -2,7 +2,7 @@
 
 # 精妙背包
 
-[English](README.md) | **中文**
+[English](README.md) | **中文** | [更新日志](CHANGELOG_zh.md)
 
 ![版本](https://img.shields.io/badge/version-0.1.0-orange)
 ![平台](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)

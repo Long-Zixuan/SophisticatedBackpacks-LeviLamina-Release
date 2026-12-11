@@ -2,7 +2,7 @@
 
 # Sophisticated Backpacks
 
-**English** | [中文](README_zh.md)
+**English** | [中文](README_zh.md) | [Changelog](CHANGELOG.md)
 
 ![Version](https://img.shields.io/badge/version-0.1.0-orange)
 ![Platform](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
