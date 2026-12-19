@@ -3,8 +3,6 @@
 # Sophisticated Backpacks
 
 **English** | [中文](README_zh.md) | [Changelog](CHANGELOG.md)
-
-![Version](https://img.shields.io/badge/version-0.1.0-orange)
 ![Platform](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![Loader](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
 ![Side](https://img.shields.io/badge/side-client-lightgrey)
@@ -60,6 +58,13 @@ This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, impleme
 | --- | --- | --- |
 | **Tree Feller Upgrade** | Breaking a log also fells the connected logs (up to 64 blocks) | ✅ Working |
 | **Health Regen Upgrade** | Slowly regenerates health (+1 HP every 4 seconds) | ✅ Working |
+| **Pickup Upgrade** | Picks up dropped items into the backpack | ✅ Working |
+| **Advanced Pickup Upgrade** | Picks up dropped items into the backpack (larger filter) | ✅ Working |
+| **Magnet Upgrade** | Pulls nearby items and experience orbs toward you | ✅ Working |
+| **Advanced Magnet Upgrade** | Pulls items from a larger radius | ✅ Working |
+| **Feeding Upgrade** | Automatically feeds the player from the backpack | ✅ Working |
+| **Advanced Feeding Upgrade** | Automatically feeds the player faster | ✅ Working |
+| **Smelting Upgrade** | Adds a furnace (input / fuel / output) to the backpack | ✅ Working |
 
 More upgrades from the Java Edition mod are planned. Item definitions and icons for further upgrades already exist in the pack, but their gameplay effects are not implemented yet.
 
