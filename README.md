@@ -65,6 +65,12 @@ This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, impleme
 | **Feeding Upgrade** | Automatically feeds the player from the backpack | ✅ Working |
 | **Advanced Feeding Upgrade** | Automatically feeds the player faster | ✅ Working |
 | **Smelting Upgrade** | Adds a furnace (input / fuel / output) to the backpack | ✅ Working |
+| **Smoking Upgrade** | Adds a smoker (input / fuel / output) to the backpack | ✅ Working |
+| **Blasting Upgrade** | Adds a blast furnace (input / fuel / output) to the backpack | ✅ Working |
+| **Crafting Upgrade** | Adds a 3×3 crafting table to the backpack | ✅ Working |
+| **Anvil Upgrade** | Adds an anvil to the backpack (combine and repair items) | ✅ Working |
+| **Stonecutter Upgrade** | Adds a stonecutter to the backpack | ✅ Working |
+| **Jukebox Upgrade** | Plays music discs from the backpack（Only support 2 discs） | ✅ Working |
 
 More upgrades from the Java Edition mod are planned. Item definitions and icons for further upgrades already exist in the pack, but their gameplay effects are not implemented yet.
 
