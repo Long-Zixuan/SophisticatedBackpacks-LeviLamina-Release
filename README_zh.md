@@ -24,6 +24,8 @@
 | 背包 | 物品浏览 |
 | --- | --- |
 | ![截图 1](screenshot/img1.png) | ![截图 2](screenshot/img2.png) |
+|与ProjectEL的联动|
+|![](screenshot/img3.png)|
 
 ---
 
@@ -65,6 +67,7 @@
 | **铁砧升级** | 背包内加入铁砧（合并与修复物品） | ✅ 已实现 |
 | **切石机升级** | 背包内加入切石机 | ✅ 已实现 |
 | **唱片机升级** | 在背包里播放唱片（目前仅支持两个唱片） | ✅ 已实现 |
+| **转换桌升级** | 背包内加入转换桌（把物品转换成 EMC）；需安装 [ProjectEL](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/EMC-LeviLamina-Release/) 模组 | ✅ 已实现 |
 
 Java 版的更多升级正在计划中。部分升级的物品定义与图标已随资源包提供，但玩法效果尚未实现。
 
