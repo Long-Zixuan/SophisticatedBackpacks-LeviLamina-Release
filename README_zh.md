@@ -24,8 +24,8 @@
 | 背包 | 物品浏览 |
 | --- | --- |
 | ![截图 1](screenshot/img1.png) | ![截图 2](screenshot/img2.png) |
-|与ProjectEL的联动|
-|![](screenshot/img3.png)|
+|与ProjectEL的联动|拆解台联动|
+|![](screenshot/img3.png)|![](screenshot/img4.png)|
 
 ---
 

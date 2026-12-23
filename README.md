@@ -24,8 +24,8 @@ This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, impleme
 | Backpack | Browsing items |
 | --- | --- |
 | ![screenshot 1](screenshot/img1.png) | ![screenshot 2](screenshot/img2.png) |
-| EMC |
-|![](screenshot/img3.png)|
+| EMC |Uncrafting Table|
+|![](screenshot/img3.png)|![](screenshot/img4.png)|
 
 ---
 
