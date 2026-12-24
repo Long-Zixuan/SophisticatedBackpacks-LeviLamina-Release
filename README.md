@@ -5,11 +5,10 @@
 **English** | [中文](README_zh.md) | [Changelog](CHANGELOG.md)
 ![Platform](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![Loader](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
-![Side](https://img.shields.io/badge/side-client-lightgrey)
 
 Sophisticated Backpacks introduces upgradable and highly customizable backpacks designed for convenient portable storage. Backpacks come in multiple tiers, each offering increased capacity and support for more upgrades that enhance functionality. They can be worn by the player or placed in the world like a block, making them both functional and flexible.
 
-This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, implemented as a **client-side** mod on top of [LeviLamina](https://github.com/LiteLDev/LeviLamina).
+This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, implemented as a mod on top of [LeviLamina](https://github.com/LiteLDev/LeviLamina).
 
 ---
 
