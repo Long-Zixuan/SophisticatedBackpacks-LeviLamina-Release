@@ -5,11 +5,10 @@
 [English](README.md) | **中文** | [更新日志](CHANGELOG_zh.md)
 ![平台](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![加载器](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
-![类型](https://img.shields.io/badge/side-client-lightgrey)
 
 **精妙背包** 提供可升级、可高度定制的背包，让随身携带物品变得方便。背包共有多个等级，等级越高容量越大、可安装的升级也越多。它既可以**由玩家穿戴**，也可以像方块一样**放置在世界中**，兼顾实用与灵活。
 
-本模组是 Java 版同名模组在 Minecraft **基岩版** 的移植，基于 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 以**客户端模组**形式实现。
+本模组是 Java 版同名模组在 Minecraft **基岩版** 的移植，基于 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 以**模组**形式实现。
 
 ---
 
