@@ -74,6 +74,7 @@ This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, impleme
 | **Stonecutter Upgrade** | Adds a stonecutter to the backpack | ✅ Working |
 | **Jukebox Upgrade** | Plays music discs from the backpack（Only support 2 discs） | ✅ Working |
 | **Transmutation Table Upgrade** | Adds a transmutation table to the backpack (burn items into EMC, then exchange EMC for items); requires the [ProjectEL](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/EMC-LeviLamina-Release/) mod | ✅ Working |
+| **Uncrafting Table upgrade** | Adds a uncrafting table to the backpack；Require the [Uncrafting Table](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/UncraftingTable-LeviLamina/) mod | ✅ Working |
 
 More upgrades from the Java Edition mod are planned. Item definitions and icons for further upgrades already exist in the pack, but their gameplay effects are not implemented yet.
 

@@ -1,14 +1,28 @@
 format = 4
 id = "github.com/Long-Zixuan/SophisticatedBackpacks-LeviLamina-Release"
-version = "3.4.0"
+version = "4.0.0-beta"
 
 [info]
 name = "Sophisticated Backpacks"
 description = "Sophisticated Backpacks for Bedrock Edition (LeviLamina)."
-tags = ["backpack", "storage", "client"]
+tags = ["backpack", "storage"]
 logo = "https://raw.githubusercontent.com/Long-Zixuan/SophisticatedBackpacks-LeviLamina-Release/main/icon.png"
 
-# 客户端模组：由 LeviLauncher 装到实例的 mods/ 目录
+# 一套代码两个构建：server（专用服务器 BDS，服务端权威）与 client（客户端 UI + 本地世界）。
+# 服务端跑权威逻辑；客户端跑原生界面，通过自定义数据包（伴侣协议）通讯。
+
+[[variants.""]]
+side = "server"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/sophisticatedbackpacks-server-windows-x64.zip"]
+place = [{ src = "sophisticatedbackpacks/", dest = "mods/sophisticatedbackpacks/" }]
+
 [[variants.""]]
 side = "client"
 platform = "win-x64"
