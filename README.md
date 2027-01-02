@@ -25,6 +25,8 @@ This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, impleme
 | ![screenshot 1](screenshot/img1.png) | ![screenshot 2](screenshot/img2.png) |
 | EMC |Uncrafting Table|
 |![](screenshot/img3.png)|![](screenshot/img4.png)|
+|Sleeping Upgrade: Sleeping Bag Deployed|Sleeping Upgrade: Sleeping Bag Packed|
+|![](screenshot/img5.png)|![](screenshot/img6.png)|
 
 ---
 

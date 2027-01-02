@@ -25,6 +25,8 @@
 | ![截圖 1](screenshot/img1.png) | ![截圖 2](screenshot/img2.png) |
 |與 ProjectEL 的聯動|拆解台聯動|
 |![](screenshot/img3.png)|![](screenshot/img4.png)|
+|睡袋升級：睡袋放置時|睡袋升級：睡袋收起時|
+|![](screenshot/img5.png)|![](screenshot/img6.png)|
 
 ---
 

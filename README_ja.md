@@ -25,6 +25,8 @@
 | ![スクリーンショット 1](screenshot/img1.png) | ![スクリーンショット 2](screenshot/img2.png) |
 |ProjectEL との連携|分解台との連携|
 |![](screenshot/img3.png)|![](screenshot/img4.png)|
+|寝袋アップグレード：寝袋設置時|寝袋アップグレード：寝袋収納時|
+|![](screenshot/img5.png)|![](screenshot/img6.png)|
 
 ---
 
