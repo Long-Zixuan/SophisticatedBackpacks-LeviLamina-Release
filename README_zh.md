@@ -2,7 +2,7 @@
 
 # 精妙背包
 
-[English](README.md) | **中文** | [更新日志](CHANGELOG_zh.md)
+[English](README.md) | **简体中文** | [繁體中文](README_zh_tw.md) | [日本語](README_ja.md) | [更新日志](CHANGELOG_zh.md)
 ![平台](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![加载器](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
 
@@ -68,6 +68,7 @@
 | **唱片机升级** | 在背包里播放唱片（目前仅支持两个唱片） | ✅ 已实现 |
 | **转换桌升级** | 背包内加入转换桌（把物品转换成 EMC）；需安装 [ProjectEL](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/EMC-LeviLamina-Release/) 模组 | ✅ 已实现 |
 | **拆解台升级** | 背包内加入拆解台；需安装 [Uncrafting Table](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/UncraftingTable-LeviLamina/) 模组 | ✅ 已实现 |
+| **睡袋升级** | 在已放置的背包旁部署一张睡袋，晚上可以睡觉（不会设置重生点）；装了该升级且未部署时，背包模型上会显示卷起的红色睡袋 | ✅ 已实现 |
 
 Java 版的更多升级正在计划中。部分升级的物品定义与图标已随资源包提供，但玩法效果尚未实现。
 

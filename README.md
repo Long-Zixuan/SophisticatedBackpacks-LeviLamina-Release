@@ -2,7 +2,7 @@
 
 # Sophisticated Backpacks
 
-**English** | [中文](README_zh.md) | [Changelog](CHANGELOG.md)
+**English** | [简体中文](README_zh.md) | [繁體中文](README_zh_tw.md) | [日本語](README_ja.md) | [Changelog](CHANGELOG.md)
 ![Platform](https://img.shields.io/badge/platform-Bedrock%20%7C%20Windows%20x64-blue)
 ![Loader](https://img.shields.io/badge/loader-LeviLamina%2026.60-green)
 
@@ -74,6 +74,7 @@ This is a port of the Java Edition mod to Minecraft **Bedrock Edition**, impleme
 | **Jukebox Upgrade** | Plays music discs from the backpack（Only support 2 discs） | ✅ Working |
 | **Transmutation Table Upgrade** | Adds a transmutation table to the backpack (burn items into EMC, then exchange EMC for items); requires the [ProjectEL](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/EMC-LeviLamina-Release/) mod | ✅ Working |
 | **Uncrafting Table upgrade** | Adds a uncrafting table to the backpack；Require the [Uncrafting Table](https://levimc.org/zh-Hans/mods/github.com/Long-Zixuan/UncraftingTable-LeviLamina/) mod | ✅ Working |
+| **Sleeping Upgrade** | Adds a deployable sleeping bag to the backpack: deploy it beside a placed backpack from the upgrade tab and sleep in it at night (it doesn't change your spawn point). While the upgrade is installed and not deployed, a rolled red sleeping bag is shown on the backpack model. | ✅ Working |
 
 More upgrades from the Java Edition mod are planned. Item definitions and icons for further upgrades already exist in the pack, but their gameplay effects are not implemented yet.
 
